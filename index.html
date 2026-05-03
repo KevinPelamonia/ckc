@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistem Olimpiade Sains</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Sistem Olimpiade Sains</h2>
+
+  <div class="btn-group">
+    <button onclick="showForm()">Pendaftaran</button>
+    <button onclick="showAdmin()">Admin</button>
+  </div>
+
+  <!-- FORM -->
+  <div id="formPage">
+    <h3>Form Pendaftaran</h3>
+
+    <input type="text" id="nama" placeholder="Nama Lengkap">
+    <input type="text" id="sekolah" placeholder="Sekolah">
+
+    <select id="jenjang">
+      <option>SD</option>
+      <option>SMP</option>
+      <option>SMA</option>
+    </select>
+
+    <select id="mapel">
+      <option>Matematika</option>
+      <option>IPA</option>
+      <option>Fisika</option>
+      <option>Kimia</option>
+      <option>Biologi</option>
+    </select>
+
+    <button onclick="daftar()">Daftar</button>
+  </div>
+
+  <!-- ADMIN -->
+  <div id="adminPage" style="display:none;">
+    <h3>Dashboard Admin</h3>
+
+    <p>Total Peserta: <b id="total"></b></p>
+    <p>Olimpiade Terfavorit: <b id="favorit"></b></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Nama</th>
+          <th>Sekolah</th>
+          <th>Jenjang</th>
+          <th>Mapel</th>
+        </tr>
+      </thead>
+      <tbody id="data"></tbody>
+    </table>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
